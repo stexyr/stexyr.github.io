@@ -414,7 +414,7 @@
           <div class="bg-os-chrome px-2 py-1.5 border-b-2 border-os-border flex items-center justify-between gap-3">
             <div class="flex items-center gap-2 bg-os-chrome pr-2">
               <span class="material-symbols-outlined text-sm text-os-crimson" aria-hidden="true">mail</span>
-              <span class="font-mono text-xs font-semibold tracking-tight text-os-ink">Contact — Mail &amp; Profiles</span>
+              <span class="font-mono text-xs font-semibold tracking-tight text-os-ink">Contact</span>
             </div>
             <div class="flex-1 h-3 win95-titlebar-striped" aria-hidden="true"></div>
             <div class="flex items-center gap-1 bg-os-chrome pl-1">
@@ -452,9 +452,7 @@
   <!-- Start Menu Popup -->
   <div id="start-menu" class="hidden fixed bottom-12 left-2 z-40 w-64 win95-window bg-os-chrome p-1">
     <div class="flex">
-      <div class="w-7 bg-os-crimson flex items-end justify-center py-2 shrink-0">
-        <span class="font-mono text-xs font-bold text-white tracking-widest uppercase -rotate-90 origin-center whitespace-nowrap">YIRAN OS</span>
-      </div>
+      <div class="w-7 bg-os-crimson shrink-0" aria-hidden="true"></div>
       <nav aria-label="Start menu" class="flex-1 flex flex-col divide-y divide-os-chrome-dark">
         <button type="button" onclick="focusWindow(&#39;win-about&#39;); toggleStartMenu()" class="px-3 py-2 text-left font-mono text-xs text-os-ink hover:bg-os-navy hover:text-white flex items-center gap-2">
           <span class="material-symbols-outlined text-sm" aria-hidden="true">desktop_windows</span>
@@ -482,21 +480,7 @@
 
   <!-- Classic 90s Bottom Taskbar -->
   <footer class="mt-auto z-30 w-full bg-os-chrome border-t-2 border-white px-2 py-1.5 flex items-center justify-between gap-2">
-    <div class="flex items-center gap-2 overflow-x-auto">
-      <button type="button" onclick="toggleStartMenu()" class="win95-btn px-3 py-1 flex items-center gap-1.5 font-mono text-xs font-bold text-os-ink shrink-0">
-        <svg class="w-4 h-3" viewBox="0 0 24 16" fill="none" aria-hidden="true">
-          <polygon points="0,16 9,4 14,10 24,0 24,16" fill="#C51D2B"></polygon>
-        </svg>
-        <span>Start</span>
-      </button>
-
-      <div class="hidden sm:flex items-center gap-1.5">
-        <button type="button" onclick="focusWindow(&#39;win-about&#39;)" class="win95-btn px-2.5 py-1 font-mono text-xs text-os-ink whitespace-nowrap">About</button>
-        <button type="button" onclick="focusWindow(&#39;win-writing&#39;)" class="win95-btn px-2.5 py-1 font-mono text-xs text-os-ink whitespace-nowrap">Investment Writing</button>
-        <button type="button" onclick="focusWindow(&#39;win-papers&#39;)" class="win95-btn px-2.5 py-1 font-mono text-xs text-os-ink whitespace-nowrap">Academic Papers</button>
-        <button type="button" onclick="focusWindow(&#39;win-contact&#39;)" class="win95-btn px-2.5 py-1 font-mono text-xs text-os-ink whitespace-nowrap">Contact</button>
-      </div>
-    </div>
+    <button type="button" onclick="toggleStartMenu()" class="win95-btn px-3 py-1 font-mono text-xs font-bold text-os-ink shrink-0">Start</button>
 
     <div class="win95-bevel-in bg-os-chrome-light px-3 py-1 font-mono text-xs text-os-ink shrink-0 tabular-nums">
       Oxford, UK · © 2026 Yiran Xu
